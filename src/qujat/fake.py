@@ -26,7 +26,8 @@ def iin(rng: random.Random | None = None) -> str:
     """Return a made-up IIN."""
     rng = rng or random.Random()
     born = dt.date(1800, 1, 1) + dt.timedelta(days=rng.randrange(36500))
-    return _finish(f"{born:%y%m%d}{rng.choice('12')}", rng)
+    digits = born.isoformat().replace("-", "")[2:]  # Windows cannot format %y before 1900
+    return _finish(f"{digits}{rng.choice('12')}", rng)
 
 
 def bin(rng: random.Random | None = None) -> str:

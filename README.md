@@ -1,5 +1,7 @@
 # qujat 🇰🇿
 
+![qujat: IIN, BIN, IBAN and tenge in words for Python](docs/media/cover-en.jpg)
+
 [![CI](https://github.com/ytetemir-stack/qujat/actions/workflows/ci.yml/badge.svg)](https://github.com/ytetemir-stack/qujat/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -13,6 +15,19 @@ Kazakhstan paperwork for Python (*құжат* means "document" in Kazakh).
 - 📊 **CSV columns**: checks a whole table and recognises the damage done by Excel
 - 🕵️ **Finds and masks** the numbers in plain text, for logs and exports
 - 📦 **Zero dependencies**, typed (`py.typed`), Python 3.10+, library and `qujat` command
+
+## Demo
+
+[![Watch the video (28 s)](docs/media/qujat-demo-en.gif)](docs/media/qujat-demo-en.mp4)
+
+[Watch the video (28 s)](docs/media/qujat-demo-en.mp4)
+
+<p>
+  <a href="docs/media/check-en.jpg"><img src="docs/media/check-en.jpg" width="49%" alt="qujat check finds a Cyrillic letter in an IBAN"></a>
+  <a href="docs/media/csv-en.jpg"><img src="docs/media/csv-en.jpg" width="49%" alt="qujat csv finds numbers damaged by Excel"></a>
+</p>
+
+<sub>The output of the commands is real; the terminal window is drawn. All names and numbers are made up. More screens: <a href="docs/media/words-en.jpg">amounts in words</a>, <a href="docs/media/mask-en.jpg">masking</a>.</sub>
 
 ## Install
 

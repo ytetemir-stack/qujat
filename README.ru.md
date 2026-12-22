@@ -1,5 +1,7 @@
 # qujat 🇰🇿
 
+![qujat: ИИН, БИН, IBAN и суммы прописью на Python](docs/media/cover-ru.jpg)
+
 [![CI](https://github.com/ytetemir-stack/qujat/actions/workflows/ci.yml/badge.svg)](https://github.com/ytetemir-stack/qujat/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -13,6 +15,19 @@
 - 📊 **Столбец в CSV**: проверяет всю таблицу и узнаёт номера, испорченные Excel
 - 🕵️ **Находит и скрывает** номера в обычном тексте, например в логах и выгрузках
 - 📦 **Без зависимостей**, с типами (`py.typed`), Python 3.10+, библиотека и команда `qujat`
+
+## Демо
+
+[![Смотреть видео (28 с)](docs/media/qujat-demo-ru.gif)](docs/media/qujat-demo-ru.mp4)
+
+[Смотреть видео (28 с)](docs/media/qujat-demo-ru.mp4)
+
+<p>
+  <a href="docs/media/check-ru.jpg"><img src="docs/media/check-ru.jpg" width="49%" alt="qujat check находит русскую букву в IBAN"></a>
+  <a href="docs/media/csv-ru.jpg"><img src="docs/media/csv-ru.jpg" width="49%" alt="qujat csv находит номера, испорченные Excel"></a>
+</p>
+
+<sub>Вывод команд настоящий, окно терминала нарисовано. Все имена и номера придуманы. Ещё скрины: <a href="docs/media/words-ru.jpg">сумма прописью</a>, <a href="docs/media/mask-ru.jpg">скрытие номеров</a>.</sub>
 
 ## Установка
 
